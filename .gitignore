@@ -1,0 +1,15 @@
+# Ignore genomes
+fasta_genomes/
+
+# Ignore prokka annotation
+prokka_output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# system files
+.DS_Store
